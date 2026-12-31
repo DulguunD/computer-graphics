@@ -372,8 +372,7 @@ def main():
     glBindVertexArray(0)
 
     # Load the texture image or checkerboard fallback.
-    # Use the project texture when available; otherwise render a checkerboard.
-    texture_path = os.path.join(os.getcwd(), "Texture2.jpg")
+    texture_path = os.path.join(os.getcwd(), "Texture.jpg")
     tex_id = load_texture_or_fallback(texture_path)
 
     # Build shaders and query uniform locations
